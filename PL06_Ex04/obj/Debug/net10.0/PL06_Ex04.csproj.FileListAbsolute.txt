@@ -1,0 +1,14 @@
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\bin\Debug\net10.0\PL06_Ex04.exe
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\bin\Debug\net10.0\PL06_Ex04.deps.json
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\bin\Debug\net10.0\PL06_Ex04.runtimeconfig.json
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\bin\Debug\net10.0\PL06_Ex04.dll
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\bin\Debug\net10.0\PL06_Ex04.pdb
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.AssemblyInfoInputs.cache
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.AssemblyInfo.cs
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.csproj.CoreCompileInputs.cache
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.dll
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\refint\PL06_Ex04.dll
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.pdb
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\PL06_Ex04.genruntimeconfig.cache
+D:\DOCUMENTO\ISTEC\IP\PL06\PL06_Ex04\obj\Debug\net10.0\ref\PL06_Ex04.dll
